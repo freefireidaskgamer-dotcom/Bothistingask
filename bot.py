@@ -6,8 +6,8 @@ import telebot
 from telebot.types import ReplyKeyboardMarkup, KeyboardButton, WebAppInfo
 
 # Environment variables (Render / Railway par set karo)
-BOT_TOKEN = os.getenv("BOT_TOKEN", "YOUR_TELEGRAM_BOT_TOKEN_HERE")
-WEB_APP_URL = os.getenv("WEB_APP_URL", "https://your-app-name.onrender.com")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8855463512:AAH0T8FF_bex_2Sn2SVPXVcKv8fu_On98xw")
+WEB_APP_URL = os.getenv("WEB_APP_URL", "https://your-railway-domain.up.railway.app")
 
 bot = telebot.TeleBot(BOT_TOKEN, parse_mode="HTML")
 app = Flask(__name__, static_folder=".")

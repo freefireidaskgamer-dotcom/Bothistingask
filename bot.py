@@ -10,7 +10,7 @@ import os
 import random
 import string
 
-TOKEN = os.getenv('BOT_TOKEN', '8855463512:AAH0T8FF_bex_2Sn2SVPXVcKv8fu_On98xw').strip()
+TOKEN = os.getenv('BOT_TOKEN', '8855463512:AAHrHq42K9XvrcWUkDlkdMUMS49tJUGf9cA').strip()
 if not TOKEN:
     raise RuntimeError(
         "Set BOT_TOKEN environment variable with a NEW BotFather token."

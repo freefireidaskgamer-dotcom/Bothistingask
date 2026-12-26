@@ -13,7 +13,7 @@ import string
 import json
 from flask import Flask, send_from_directory
 
-TOKEN = os.getenv('BOT_TOKEN', '8947190081:AAGehgpYRjWZykjjDRlvn_mwFsft_X077EE').strip()
+TOKEN = os.getenv('BOT_TOKEN', '8855463512:AAH0T8FF_bex_2Sn2SVPXVcKv8fu_On98xw').strip()
 if not TOKEN:
     raise RuntimeError(
         "Set BOT_TOKEN environment variable with a NEW BotFather token."

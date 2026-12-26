@@ -27,7 +27,7 @@ except ImportError:
     ImageDraw = None
     HAS_PIL = False
 
-TOKEN = os.getenv('BOT_TOKEN', '8855463512:AAG_KhR-cjNd3M1JSbnFHULFC4p9zQv4iWk').strip()
+TOKEN = os.getenv('BOT_TOKEN', '8855463512:AAH0T8FF_bex_2Sn2SVPXVcKv8fu_On98xw').strip()
 if not TOKEN:
     raise RuntimeError(
         "Set BOT_TOKEN environment variable with a NEW BotFather token."
